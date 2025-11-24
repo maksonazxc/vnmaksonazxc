@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Комп'ютерний клуб maksonaclub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Відео фон -->
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="fon.mp4" type="video/mp4">
+  </video>
+
+  <!-- Фонове аудіо (без елементів керування) -->
+  <audio id="bg-audio" src="audio.mp3" preload="auto" loop></audio>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"><img src="logo.png" alt="Логотип"></div>
+        <div>
+          <div class="title">maksonaclub</div>
+          <div class="subtitle">Комп'ютерний клуб • Ігри • Турніри</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Про нас</a>
+        <a href="#services">Послуги</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#register">Реєстрація</a>
+        <a href="#contacts">Контакти</a>
+        <a href="site.html">Ціни</a>
+        <form id="search-form">
+          <input id="site-search" type="search" placeholder="Пошук..." aria-label="Пошук">
+        </form>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Комп'ютерний клуб <span class="accent">maksonaclub</span></h1>
+        <p>Сучасні ПК, швидкий інтернет, зручні крісла та дружня атмосфера. Приходь і грай з друзями!</p>
+        <button class="btn" onclick="window.location.href='login.html'">Приєднатися</button>
+      </div>
+      <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80" alt="gaming" class="hero-img">
+    </section>
+
+    <section id="about">
+      <h2>Про клуб</h2>
+      <p>maksonaclub — це більше, ніж просто комп’ютерний клуб. Це місце, де народжуються перемоги, де геймери стають справжньою командою, а кожен матч — це вибух емоцій і драйву. Тут панує неонова енергія, запах свіжої кави, звук клацання клавіатури й вигуки радості після переможних раундів.</p>
+    </section>
+
+    <section id="services">
+      <h2>Наші послуги</h2>
+      <ul>
+        <li>Погодинна оренда ПК</li>
+        <li>Турніри з популярних ігор</li>
+        <li>Коворкінг-зона</li>
+        <li>Напої та снеки</li>
+      </ul>
+    </section>
+
+    <section id="gallery">
+      <h2>Галерея</h2>
+      <div class="gallery">
+        <img src="1.jpg" alt="gallery 1">
+        <img src="2.png" alt="gallery 2">
+        <img src="3.jpg" alt="gallery 3">
+      </div>
+    </section>
+
+    <section id="register">
+      <h2>Реєстрація</h2>
+      <form id="register-form">
+        <input type="text" id="username" placeholder="Ваше ім'я" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Пароль" required>
+        <button type="submit" class="btn">Зареєструватися</button>
+      </form>
+      <p id="register-message"></p>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакти</h2>
+      <p>📍 Адреса: м. Київ, вул. Прикладна, 10</p>
+      <p>📞 Телефон: +38 (068) 572-02-36</p>
+      <p>✉️ Email: maksonazxc@gmail.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 maksonaclub — Всі права захищено.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
